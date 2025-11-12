@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: finance-cloud-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/finance_db
+    username: rippling
+    password: rippling123
+  jpa:
+    hibernate:
+      ddl-auto: update
+  kafka:
+    bootstrap-servers: localhost:9093
+    consumer:
+      group-id: finance-cloud-service
+server:
+  port: 8084

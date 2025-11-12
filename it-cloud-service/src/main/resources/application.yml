@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: it-cloud-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/it_db
+    username: rippling
+    password: rippling123
+  jpa:
+    hibernate:
+      ddl-auto: update
+  kafka:
+    bootstrap-servers: localhost:9093
+    consumer:
+      group-id: it-cloud-service
+server:
+  port: 8083

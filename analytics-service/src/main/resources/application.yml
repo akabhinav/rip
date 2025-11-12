@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: analytics-service
+  elasticsearch:
+    uris: http://localhost:9200
+  kafka:
+    bootstrap-servers: localhost:9093
+    consumer:
+      group-id: analytics-service
+server:
+  port: 8086
